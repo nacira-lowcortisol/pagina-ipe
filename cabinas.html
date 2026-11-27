@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Buscar Cabinas - VitaPod</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<a href="index.html" class="marca">
+			<img src="img/logo.svg" alt="Logo VitaPod">
+			<h1>VitaPod</h1>
+		</a>
+		<nav>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="cabinas.html" class="activo">Buscar cabinas</a></li>
+				<li><a href="nosotros.html">Sobre nosotros</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<section class="principal" style="padding: 3rem 5%;">
+		<h2>Localiza tu cabina VitaPod</h2>
+		<p>Consulta la disponibilidad en tiempo real y acude sin cita previa.</p>
+		
+		<div class="buscador-caja">
+			<input type="text" id="filtroCiudad" placeholder="Escribe tu ciudad (ej. Córdoba, Madrid, Sevilla)..." onkeyup="filtrarCabinas()">
+			<button class="btn-primario" onclick="filtrarCabinas()">Buscar</button>
+		</div>
+	</section>
+
+	<section class="info">
+		<div class="grid-pasos" id="listaCabinas">
+			<div class="tarjeta cabina-item" data-ciudad="cordoba córdoba">
+				<span class="estado disponible">Disponible ahora</span>
+				<h3>Cabina Estación Córdoba</h3>
+				<p><strong>Dirección:</strong> Glorieta de las Tres Culturas, s/n, Córdoba</p>
+				<p><strong>Horario:</strong> 24 horas / 7 días</p>
+			</div>
+
+			<div class="tarjeta cabina-item" data-ciudad="cordoba córdoba">
+				<span class="estado disponible">Disponible ahora</span>
+				<h3>Farmacia Central Ronda</h3>
+				<p><strong>Dirección:</strong> Av. Ronda de los Tejares, 18, Córdoba</p>
+				<p><strong>Horario:</strong> 08:00 - 22:00</p>
+			</div>
+
+			<div class="tarjeta cabina-item" data-ciudad="madrid">
+				<span class="estado ocupada">En uso (libre en 2 min)</span>
+				<h3>Centro Comercial Príncipe Pío</h3>
+				<p><strong>Dirección:</strong> Paseo de la Florida, 2, Madrid</p>
+				<p><strong>Horario:</strong> 10:00 - 22:00</p>
+			</div>
+
+			<div class="tarjeta cabina-item" data-ciudad="sevilla">
+				<span class="estado disponible">Disponible ahora</span>
+				<h3>Estación Santa Justa</h3>
+				<p><strong>Dirección:</strong> Av. de Kansas City, s/n, Sevilla</p>
+				<p><strong>Horario:</strong> 06:00 - 00:00</p>
+			</div>
+
+			<div class="tarjeta cabina-item" data-ciudad="barcelona">
+				<span class="estado disponible">Disponible ahora</span>
+				<h3>Campus Diagonal</h3>
+				<p><strong>Dirección:</strong> Av. Diagonal, 643, Barcelona</p>
+				<p><strong>Horario:</strong> 07:30 - 21:30</p>
+			</div>
+
+			<div class="tarjeta cabina-item" data-ciudad="valencia">
+				<span class="estado disponible">Disponible ahora</span>
+				<h3>Mercado de Colón</h3>
+				<p><strong>Dirección:</strong> Carrer de Jorge Juan, 19, Valencia</p>
+				<p><strong>Horario:</strong> 08:00 - 23:00</p>
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="footer-contenido">
+			<div>
+				<h3>VitaPod Health Tech</h3>
+				<p style="color: #94a3b8; font-size: 0.9rem; margin-top: 0.4rem;">Innovación al servicio de la atención primaria.</p>
+			</div>
+			<div class="footer-enlaces">
+				<a href="index.html">Inicio</a>
+				<a href="cabinas.html">Buscar cabinas</a>
+				<a href="nosotros.html">Sobre nosotros</a>
+				<a href="nosotros.html#privacidad">Privacidad de datos</a>
+			</div>
+		</div>
+		<p class="copyright">© 2026 VitaPod S.L. — Proyecto de simulación empresarial (IPE).</p>
+	</footer>
+
+	<script>
+		function filtrarCabinas() {
+			const texto = document.getElementById('filtroCiudad').value.toLowerCase();
+			const cabinas = document.querySelectorAll('.cabina-item');
+
+			cabinas.forEach(cabina => {
+				const ciudad = cabina.getAttribute('data-ciudad');
+				const contenido = cabina.textContent.toLowerCase();
+				if (ciudad.includes(texto) || contenido.includes(texto)) {
+					cabina.style.display = 'block';
+				} else {
+					cabina.style.display = 'none';
+				}
+			});
+		}
+	</script>
+</body>
+</html>

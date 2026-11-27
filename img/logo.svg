@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="podGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e6f2ff" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00a8e8" />
+      <stop offset="100%" stop-color="#0066cc" />
+    </linearGradient>
+  </defs>
+
+  
+  <circle cx="100" cy="100" r="90" fill="#ffffff" stroke="#0a2540" stroke-width="7" />
+
+  
+  <path d="M 52 72 A 42 42 0 0 0 52 128" fill="none" stroke="#00a8e8" stroke-width="6" stroke-linecap="round" />
+  <path d="M 38 60 A 60 60 0 0 0 38 140" fill="none" stroke="#0066cc" stroke-width="6" stroke-linecap="round" />
+  <path d="M 24 48 A 78 78 0 0 0 24 152" fill="none" stroke="#0a2540" stroke-width="6" stroke-linecap="round" />
+
+  
+  <path d="M 148 72 A 42 42 0 0 1 148 128" fill="none" stroke="#00a8e8" stroke-width="6" stroke-linecap="round" />
+  <path d="M 162 60 A 60 60 0 0 1 162 140" fill="none" stroke="#0066cc" stroke-width="6" stroke-linecap="round" />
+  <path d="M 176 48 A 78 78 0 0 1 176 152" fill="none" stroke="#0a2540" stroke-width="6" stroke-linecap="round" />
+
+  
+  <rect x="66" y="42" width="68" height="110" rx="34" fill="url(#podGrad)" stroke="#0a2540" stroke-width="6" />
+  
+  
+  <rect x="86" y="48" width="28" height="7" rx="3.5" fill="#00a8e8" />
+
+  
+  <rect x="77" y="64" width="46" height="44" rx="14" fill="url(#screenGrad)" stroke="#0a2540" stroke-width="4.5" />
+
+  
+  <circle cx="91" cy="83" r="4.5" fill="#ffffff" />
+  <circle cx="92" cy="82" r="1.8" fill="#0a2540" />
+  <circle cx="109" cy="83" r="4.5" fill="#ffffff" />
+  <circle cx="110" cy="82" r="1.8" fill="#0a2540" />
+
+  
+  <path d="M 93 95 Q 100 101 107 95" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" />
+
+  
+  <rect x="97" y="121" width="6" height="18" rx="2" fill="#0066cc" />
+  <rect x="91" y="127" width="18" height="6" rx="2" fill="#0066cc" />
+
+  
+  <line x1="56" y1="154" x2="144" y2="154" stroke="#0a2540" stroke-width="6" stroke-linecap="round" />
+</svg>
